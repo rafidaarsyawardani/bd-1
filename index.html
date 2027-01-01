@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ada kejutan buat kamu 🌼</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="mulai"><img src="assets/stiker/imut.webp" alt=""><h1>psstt… ada kejutan 🌼</h1><button class="btn">ketuk buat buka ♡</button></div>
+<audio id="lagu" loop preload="auto"></audio>
+<button id="suara">🔊</button>
+<div class="kupu"><img src="assets/ornamen/butterfly.webp" alt=""></div>
+<div class="kupu" style="animation-delay:-8s;width:28px"><img src="assets/ornamen/butterfly.webp" alt=""></div>
+<div id="flash"></div>
+<main id="app">
+
+<section class="page on" id="pPin">
+  <img src="assets/ornamen/lantern.webp" class="float" style="height:110px" alt="">
+  <div class="card" id="kotakPin">
+    <h1>haiii <span class="nama"></span>!!<br>ada kejutan nihh 🤍</h1>
+    <p>masukin passwordnya dulu dong hihiii</p>
+    <img id="maskot" src="assets/stiker/peluk.webp" class="stiker" style="width:105px;height:105px" alt="">
+    <div id="dots"></div>
+    <div id="keys"></div>
+    <p style="margin-top:10px"><small>clue: <span id="clue"></span></small></p>
+  </div>
+</section>
+
+<section class="page" id="pPintu">
+  <img id="pintu" src="assets/stiker/pintu0.png" class="stiker" style="width:240px;height:240px" alt="">
+  <h1>WAAAA!!<br>berhasil dibuka 😭🌼</h1>
+  <p>ternyata kamu masih inget passwordnya. eh bentar, ada yang ngintip…</p>
+  <button class="btn" id="ketuk">tok tok, buka pintunya ♡</button>
+  <button class="btn next hide">masuk yukk</button>
+</section>
+
+<section class="page" id="pTanya">
+  <img id="mohon" src="assets/stiker/please.webp" class="stiker" alt="">
+  <h1>udah siap nerima<br>kejutan dari aku??</h1>
+  <p id="omel">jawab yang bener yaa 👀</p>
+  <div><button class="btn next">SIAPPP BGTT!!</button><button class="btn alt" id="gak">hmm gak dulu</button></div>
+</section>
+
+<section class="page" id="pTangkap">
+  <h1>misi pertama!!</h1>
+  <p>tangkap 8 hati yang kabur dulu, baru boleh lanjut 😤 <b id="skor">0/8</b></p>
+  <div id="arena"><img src="assets/stiker/cium.webp" style="width:130px;left:30%;top:60%" alt=""></div>
+  <button class="btn next hide">misi sukses, lanjut!</button>
+</section>
+
+<section class="page" id="pKado">
+  <h1>ini kado buat kamu 🎁</h1>
+  <p id="teksKado">ketuk kadonya 3x yaa, pelan-pelan aja</p>
+  <div id="kado">
+    <img class="isi" src="assets/stiker/tada.webp" alt="">
+    <img class="badan" src="assets/ornamen/gift.webp" alt="kado">
+    <img class="tutup" src="assets/ornamen/gift.webp" alt="">
+  </div>
+  <button class="btn next hide">masih ada lagi??</button>
+</section>
+
+<section class="page" id="pKue">
+  <h1>HAPPY BIRTHDAY<br><span class="nama"></span>!! 🎂</h1>
+  <p id="teksKue">make a wish dulu… terus tiup lilinnya (ketuk satu-satu)</p>
+  <div class="siUltah"></div>
+  <div id="kue"><div id="lilin"></div><div class="tier t2"></div><div class="tier t1"></div><div class="piring"></div></div>
+  <img src="assets/stiker/makankue.webp" class="stiker" style="width:120px;height:120px" alt="">
+  <button class="btn next hide">aminnn, lanjut ✨</button>
+</section>
+
+<section class="page" id="pFoto">
+  <h1>galeri si paling<br>ulang tahun 📸</h1>
+  <div id="galeri"></div>
+  <button id="jepret" style="background:none" aria-label="jepret"><img src="assets/ornamen/camera.webp" class="float" style="width:130px" alt=""></button>
+  <p><small>pencet kameranya!</small></p>
+  <button class="btn next">next surprise 🤍</button>
+</section>
+
+<section class="page" id="pKal">
+  <h1>lorong kenangan 🗓️</h1>
+  <p>ketuk semua hati di kalender</p>
+  <div id="kal"><img src="assets/ornamen/calendar.webp" alt=""></div>
+  <div class="card" id="memo">belum ada yang dibuka…</div>
+  <button class="btn next hide">aww, lanjut</button>
+</section>
+
+<section class="page" id="pSurat">
+  <h1>ada surat buat kamu 💌</h1>
+  <p>ketuk segel angsanya</p>
+  <div id="amplop">
+    <div class="dalam"></div>
+    <div class="kertas">buat <span class="nama" style="margin-left:5px"></span> ♡</div>
+    <img class="depan" src="assets/ornamen/envelope.webp" alt="amplop">
+    <img class="flap" src="assets/ornamen/envelope.webp" alt="">
+  </div>
+</section>
+
+<section class="page" id="pBaca">
+  <h1>baca pelan-pelan yaa 🥹</h1>
+  <div class="card" id="isiSurat"></div>
+  <button class="btn next">udah baca (sambil senyum)</button>
+</section>
+
+<section class="page" id="pBunga">
+  <h1>bunga buat kamu 💐</h1>
+  <p>ketuk buketnya, tiap ketukan ada 1 alasan aku sayang kamu</p>
+  <img id="buket" src="assets/ornamen/bouquet.webp" class="float" alt="buket">
+  <div class="card" id="alasan">…</div>
+  <button class="btn next hide">ih gemes, lanjut</button>
+</section>
+
+<section class="page" id="pGosok">
+  <h1>kartu rahasia 🤫</h1>
+  <p>gosok pakai jari kamu</p>
+  <div id="gosok"><span>kamu adalah hadiah terbaik yang pernah aku punya 🤍</span><canvas width="280" height="150"></canvas></div>
+  <img src="assets/stiker/love.webp" class="stiker" style="width:140px;height:140px" alt="">
+  <button class="btn next hide">lanjut, deg-degan nih</button>
+</section>
+
+<section class="page" id="pKupon">
+  <h1>pilih hadiah kamu 🛍️</h1>
+  <p id="teksKupon">boleh pilih <b>3</b> aja yaa, jangan maruk hehe</p>
+  <div id="kupon"></div>
+  <p id="nota"><small>nanti screenshot terus kirim ke aku</small></p>
+  <button class="btn next hide">deal!!</button>
+</section>
+
+<section class="page" id="pAkhir">
+  <div class="bingkai f" id="fotoAkhir"><div class="lubang"></div><img src="assets/ornamen/frame.webp" alt=""></div>
+  <h1>i love you,<br><span class="nama"></span> ♡</h1>
+  <p>umur boleh nambah, tapi gemesnya jangan dikurangin yaa. see you di semua ulang tahun kamu berikutnya 🥹</p>
+  <div class="bingkai m" id="cermin" style="width:170px"><div class="lubang"></div><img src="assets/ornamen/mirror.webp" alt=""></div>
+  <p><small>manusia paling cakep hari ini ☝️</small></p>
+  <button class="btn" id="hujan">peluk virtual 🫂</button>
+  <button class="btn alt" id="ulang">ulang dari awal ↺</button>
+</section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

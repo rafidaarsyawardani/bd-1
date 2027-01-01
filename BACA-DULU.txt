@@ -1,0 +1,28 @@
+CARA BUKA DI VS CODE
+1. Ekstrak zip, lalu di VS Code: File > Open Folder > pilih "kado-ultah".
+2. Pasang extension "Live Server", klik kanan index.html > Open with Live Server.
+   (Atau klik dua kali index.html, langsung terbuka di browser.)
+PIN: 3002
+LAGU: masukkan file "Penjaga Hati" ke folder musik, beri nama lagu.mp3
+
+ISI FOLDER
+index.html        halaman-halamannya
+css/style.css     warna, latar, animasi
+js/config.js      nama, PIN, surat, kupon, lagu  <- edit di sini
+js/script.js      semua interaksi
+assets/ornamen    gambar ornamen
+assets/stiker     stiker gerak
+assets/font       font
+foto/             1.jpg (yang ulang tahun)
+musik/lagu.mp3    lagu latar
+
+GANTI LAGU
+Timpa musik/lagu.mp3 dengan lagumu (nama tetap lagu.mp3).
+Atau taruh file lain di folder musik, lalu ubah baris "lagu" di js/config.js.
+
+GANTI FOTO
+Timpa file di folder foto dengan nama yang sama. Foto tegak paling pas.
+
+SOAL LAGU OTOMATIS
+Banyak browser menahan suara sebelum layar disentuh. Kalau begitu, muncul
+layar "ketuk buat buka", lalu lagu langsung nyala dari halaman PIN.
